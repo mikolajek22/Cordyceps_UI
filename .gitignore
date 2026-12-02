@@ -1,0 +1,8 @@
+# Wyniki budowania – zawsze da się je odtworzyć z kodu
+build/
+build-*/
+
+# Ustawienia specyficzne dla jednego komputera
+CMakeUserPresets.json
+.vscode/cmake-kits.json
+.qmlls.ini
