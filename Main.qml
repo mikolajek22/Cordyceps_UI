@@ -1,32 +1,6 @@
-// import QtQuick
-// import QtQuick.Controls
-
-// Window {
-//     id: root
-
-//     width: 1024
-//     height: 600
-//     visible: true
-//     title: qsTr("Cordyceps UI")
-//     color: "#fb7e01"
-//     property int clickedCount: 0
-
-//     Column {
-//         anchors.centerIn: parent
-//         Text {
-//             anchors.horizontalCenter: parent.horizontalCenter
-
-//         }
-//         Button {
-//             anchors.horizontalCenter: parent.horizontalCenter
-//         }
-        
-//     }
-
-// }
-
 import QtQuick
 import QtQuick.Controls
+import QtQuick.Layouts
 
 Window {
     id: root
@@ -35,26 +9,32 @@ Window {
     height: 600
     visible: true
     title: qsTr("Cordyceps UI")
-    color: "#202124"
+    color: "#000000"
 
-    property int clickCount: 0
+    RowLayout
+    {
+        anchors.fill: parent
+        spacing: 0
 
-    Column {
-        anchors.centerIn: parent
-        spacing: 20
+        Rectangle
+        {
+            Layout.fillWidth: true
+            Layout.fillHeight: true
+            color: "#1a1a1a"
 
-        Text {
-            anchors.horizontalCenter: parent.horizontalCenter
-            text: qsTr("Kliknięto %1 razy").arg(root.clickCount)
-            color: "white"
-            font.pixelSize: 32
+            Text {
+                anchors.centerIn: parent
+                text: qsTr("Pages")
+                color: "white"
+                font.pixelSize: 32
+            }
         }
 
-        Button {
-            anchors.horizontalCenter: parent.horizontalCenter
-            text: qsTr("Kliknij")
-            onClicked: root.clickCount++
-            font.pixelSize: 24
+        Rectangle
+        {
+            Layout.preferredWidth: 96
+            Layout.fillHeight: true
+            color: '#424242'
         }
     }
 }
